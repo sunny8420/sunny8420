@@ -1,16 +1,17 @@
-## Hi there 👋
+# 🖐️ Hii.. , I'm Sunny Rathor ⭐
+**A passionate learner from India**
 
-<!--
-**sunny8420/sunny8420** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Email Me 👉 ✉️ **sunnyrathor420320@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-Here are some ideas to get you started:
+- 🌱 **I’m currently learning:** Python, Data Science, Sql, and Machine Learning
+- 👯 **I’m looking to collaborate on:** A multilingual AI health advisory chatbot for SIH — focused on disease awareness and preventive healthcare
+- 🤔 **I’m looking for help with:** Analyze the algorithm and perdict the Model
+- 💬 **Ask me about:** Collaboration, Tech Support
+- 📫 **How to reach me:** sunnyrathor420320@gmail.com
+- 😄 **Pronouns:** He/Him
+- ⚡ **Fun fact:** Trust Gods Plan.
+- <!-- Snake Game Repo View -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
